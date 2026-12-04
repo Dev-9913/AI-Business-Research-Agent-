@@ -7,6 +7,10 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
 
+**🚀 Live demo:** [ai-business-research-agent-coral.vercel.app](https://ai-business-research-agent-coral.vercel.app) · **API:** [ai-business-research-agent-api.onrender.com](https://ai-business-research-agent-api.onrender.com/api/health)
+
+> The backend runs on Render's free tier and sleeps after 15 minutes of inactivity, so the first question after a pause can take up to ~50 seconds.
+
 ---
 
 ## 📖 Project Overview
